@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container align-items-center">
+            <a class="navbar-brand" href="#">
+                <img src="imgs/logo.png" class="logo" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Trips
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-disabled="true">Destination</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-disabled="true">Contact Us</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-warning me-3" type="submit">Search</button>
+                </form>
+                <button class="btn btn-outline-warning" type="submit">Log In</button>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+    <!-- Slider Start -->
+    <section id="slider">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imgs/slider/slider1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-uppercase fs-3">bangkok</h5>
+                        <p>we had such great time in bangkok.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="imgs/slider/slider2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-uppercase fs-3">new york</h5>
+                        <p>we had such great time in new york.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="imgs/slider/slider3.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-uppercase fs-3">pyramids</h5>
+                        <p>we had such great time in pyramids.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- Slider End -->
+    <!-- accordion Start -->
+
+    <section id="accordion" class="container my-5">
+        <div class="accordion accordion-flush border border-1 rounded" id="accordionFlushExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                        Cairo
+                    </button>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body"><b>Cairo, the capital of Egypt,</b> is a bustling metropolis known for
+                        its rich history and vibrant culture. It is home to the iconic Pyramids of Giza, the Sphinx, and
+                        the Egyptian Museum, which houses an extensive collection of ancient artifacts. The city offers
+                        a unique blend of modernity and tradition, with bustling markets, historic mosques, and lively
+                        street life. Visitors can explore the Nile River, enjoy traditional Egyptian cuisine, and
+                        experience the warmth of Egyptian hospitality.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                        Bangkok
+                    </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body"><b>Bangkok, the capital of Thailand,</b> is a vibrant city known for its
+                        ornate shrines and bustling street life. The city is famous for its lively markets, delicious
+                        street food, and cultural landmarks such as the Grand Palace and Wat Phra Kaew. Visitors can
+                        explore the city's many neighborhoods, each with its own unique character, and experience the
+                        warmth and hospitality of the Thai people.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                        New York
+                    </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse"
+                    data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body"><b>New York City,</b> often simply called New York, is the largest city
+                        in the United States. Known for its iconic landmarks such as Times Square, Central Park, and the
+                        Statue of Liberty, New York is a global hub for finance, culture, and entertainment. The city's
+                        diverse neighborhoods, world-class museums, and vibrant arts scene make it a must-visit
+                        destination for travelers. plugin adds the appropriate classes that we use to style each
+                        element. These classes control the overall appearance, as well as the showing and hiding via CSS
+                        transitions. You can modify any of this with custom CSS or overriding our default variables.
+                        It’s also worth noting that just about any HTML can go within the .accordion-body, though the
+                        transition does limit overflow.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- accordion End -->
+    <!-- destination Start -->
+    <section id="destinations" class="container my-5">
+        <h3 class="section-header">Popular Destinations</h3>
+        <div class="row">
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g1.png" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g4.png" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">France</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g3.png" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Dubai</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g2.png" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g5.png" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g6.png" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g-7.jpg" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g-8.jpg" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+            <!----------------------- Card Start ----------------------->
+            <div class="card border-0 col-lg-4 col-md-6 col-12 p-5">
+                <div class="dest-img-container">
+                    <img src="imgs/destinations/g-9.jpg" class="card-img-top" alt="...">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fs-3">Cairo</h5>
+                    <p class="card-text text-muted">Some quick example text to build on the card title and make up the
+                        bulk of the
+                        card’s content.</p>
+                    <a href="#" class="btn btn-outline-warning">Explore</a>
+                </div>
+            </div>
+            <!----------------------- Card End ----------------------->
+        </div>
+
+    </section>
+    <!-- destination End -->
+    <!-- Team Start -->
+    <section id="team" class="container my-5">
+        <h3 class="section-header">Thanks For</h3>
+        <div class="row mt-5">
+            <div class="col-lg-4 col-12 position-relative rounded overflow-hidden">
+                <div class="team-img-container rounded">
+                    <img src="imgs/team/team_1.jpg" alt="" class="rounded">
+                    <div class="team-solid-bg rounded d-flex justify-content-center align-items-center flex-column">
+                        <h6 class="fw-bolder fs-5">Eng. Ahmed Mohamed</h6>
+                        <p>UI/UX Designer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12 position-relative rounded overflow-hidden">
+                <div class="team-img-container rounded">
+                    <img src="imgs/team/team_2.jpg" alt="" class="rounded">
+                    <div class="team-solid-bg rounded d-flex justify-content-center align-items-center flex-column">
+                        <h6 class="fw-bolder fs-5">Eng. Ahmed Mohamed</h6>
+                        <p>UI/UX Designer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-12 position-relative rounded overflow-hidden">
+                <div class="team-img-container rounded">
+                    <img src="imgs/team/team_3.jpg" alt="" class="rounded">
+                    <div class="team-solid-bg rounded d-flex justify-content-center align-items-center flex-column">
+                        <h6 class="fw-bolder fs-5">Eng. Ahmed Mohamed</h6>
+                        <p>UI/UX Designer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Team End -->
+    <!-- News Start -->
+    <section id="news" class="container my-5">
+        <h3 class="section-header">World News</h3>
+        <div class="d-flex flex-column">
+            <!-- the card -->
+            <div class="news-card row muted-bg rounded shadow-sm my-3">
+                <div class="news-card-info p-4 col-md-6">
+                    <h4 class="fs-2 text-main mb-3">Podcast Title</h4>
+                    <p class="mb-3"><i class="fa-solid fa-calendar-days me-2"></i> Mon, May 25th 2023</p>
+                    <p class="text-muted fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+                        doloribus corrupti incidunt minima eveniet libero at unde error cumque fuga voluptate
+                        consequatur vel dolorum fugiat molestias, itaque, sequi iure inventore. Lorem ipsum dolor sit
+                        amet, consectetur adipisicing elit. Repudiandae doloremque odit dolore reprehenderit cum?
+                        Repellendus in et error nihil! Quae quidem laudantium quibusdam dicta illum natus possimus
+                        voluptate quis rerum.</p>
+                    <div class="d-flex pt-3">
+                        <p class="me-3 news-lable"><i class="fa-solid fa-bookmark me-1"></i> Podcast</p>
+                        <p class="me-3 news-lable"><i class="fa-solid fa-clock me-1"></i> 35 Min</p>
+                        <p class="me-3 news-lable"><i class="fa-solid fa-play me-1"></i> Play Episode</p>
+                    </div>
+                </div>
+                <div class="news-card-img col-md-6 p-0 text-end rounded">
+                    <img src="imgs/news/package-1.jpg" alt="" class="rounded">
+                </div>
+            </div>
+            <!-- the card -->
+            <!-- the card -->
+            <div class="news-card row muted-bg rounded shadow-sm my-3">
+                <div class="news-card-img col-md-6 col-12 p-0 text-start rounded">
+                    <img src="imgs/news/package-2.jpg" alt="" class="rounded special-polygon">
+                </div>
+                <div class="news-card-info p-4 col-md-6 col-12">
+                    <h4 class="fs-2 text-main mb-3">Podcast Title</h4>
+                    <p class="mb-3"><i class="fa-solid fa-calendar-days me-2"></i> Mon, May 25th 2023</p>
+                    <p class="text-muted fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+                        doloribus corrupti incidunt minima eveniet libero at unde error cumque fuga voluptate
+                        consequatur vel dolorum fugiat molestias, itaque, sequi iure inventore. Lorem ipsum dolor sit
+                        amet, consectetur adipisicing elit. Repudiandae doloremque odit dolore reprehenderit cum?
+                        Repellendus in et error nihil! Quae quidem laudantium quibusdam dicta illum natus possimus
+                        voluptate quis rerum.</p>
+                    <div class="d-flex pt-3">
+                        <p class="me-3 news-lable"><i class="fa-solid fa-bookmark me-1"></i> Podcast</p>
+                        <p class="me-3 news-lable"><i class="fa-solid fa-clock me-1"></i> 35 Min</p>
+                        <p class="me-3 news-lable"><i class="fa-solid fa-play me-1"></i> Play Episode</p>
+                    </div>
+                </div>
+            </div>
+            <!-- the card -->
+            <!-- the card -->
+            <div class="news-card row muted-bg rounded shadow-sm my-3">
+                <div class="news-card-info p-4 col-md-6 col-12">
+                    <h4 class="fs-2 text-main mb-3">Podcast Title</h4>
+                    <p class="mb-3"><i class="fa-solid fa-calendar-days me-2"></i> Mon, May 25th 2023</p>
+                    <p class="text-muted fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+                        doloribus corrupti incidunt minima eveniet libero at unde error cumque fuga voluptate
+                        consequatur vel dolorum fugiat molestias, itaque, sequi iure inventore. Lorem ipsum dolor sit
+                        amet, consectetur adipisicing elit. Repudiandae doloremque odit dolore reprehenderit cum?
+                        Repellendus in et error nihil! Quae quidem laudantium quibusdam dicta illum natus possimus
+                        voluptate quis rerum.</p>
+                    <div class="d-flex pt-3">
+                        <p class="me-3 news-lable"><i class="fa-solid fa-bookmark me-1"></i> Podcast</p>
+                        <p class="me-3 news-lable"><i class="fa-solid fa-clock me-1"></i> 35 Min</p>
+                        <p class="me-3 news-lable"><i class="fa-solid fa-play me-1"></i> Play Episode</p>
+                    </div>
+                </div>
+                <div class="news-card-img col-md-6 col-12 p-0 text-end rounded">
+                    <img src="imgs/news/package-3.jpg" alt="" class="rounded">
+                </div>
+            </div>
+            <!-- the card -->
+        </div>
+    </section>
+    <!-- News End -->
+    <!-- Join us Start -->
+    <section id="joinUs" class="container my-5">
+        <h3 class="section-header mb-2">Join Us</h3>
+        <div class="social-container row mt-3">
+            <div class="social-card col-md-3 col-6 d-flex flex-column align-items-center p-2 shadow rounded">
+                <h5>Subscribe Now</h5>
+                <img src="imgs/social logos/youtube.png" alt="" class="my-3">
+                <a href="#" class="fw-medium">Go To Link</a>
+            </div>
+            <div class="social-card col-md-3 col-6 d-flex flex-column align-items-center p-2 shadow rounded">
+                <h5>Follow</h5>
+                <img src="imgs/social logos/facebook.png" alt="" class="my-3">
+                <a href="#" class="fw-medium">Go To Link</a>
+            </div>
+            <div class="social-card col-md-3 col-6 d-flex flex-column align-items-center p-2 shadow rounded">
+                <h5>Like The Page</h5>
+                <img src="imgs/social logos/linkedin.png" alt="" class="my-3">
+                <a href="#" class="fw-medium">Go To Link</a>
+            </div>
+            <div class="social-card col-md-3 col-6 d-flex flex-column align-items-center p-2 shadow rounded">
+                <h5>Watch Reels</h5>
+                <img src="imgs/social logos/insta.png" alt="" class="my-3">
+                <a href="#" class="fw-medium">Go To Link</a>
+            </div>
+        </div>
+    </section>
+    <!-- Join us End -->
+<!-- Contact us Start -->
+    <section id="contactUs" class="container my-5">
+        <div class="row py-5">
+            <div class="col-md-4 col-12">
+                <h3 class="text-main mb-2 fs-4">Contact Us</h3>
+                <ul>
+                    <li class="mb-2"><a href="#" class="text-black">Visit Us</a></li>
+                    <li class="mb-2"><a href="#" class="text-black">Take a Look</a></li>
+                    <li class=""><a href="#" class="text-black">Get in Touch</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 col-12">
+                <h3 class="text-main mb-2 fs-4">Good Company</h3>
+                <ul>
+                    <li class="mb-2"><a href="#" class="text-black">Service for All</a></li>
+                    <li class="mb-2"><a href="#" class="text-black">Provide Best Services</a></li>
+                    <li class=""><a href="#" class="text-black">You Will Be Better Than Before</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 col-12">
+                <img src="imgs/book-img.png" alt="" class="img-fluid">
+                <ul>
+                    <li class="mb-2"><a href="#" class="text-black">Tel : 016787796609</a></li>
+                    <li class="mb-2"><a href="#" class="text-black">Address : Egypt</a></li>
+                    <li class=""><a href="#" class="text-black">Fax : 000.00.000</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+<!-- Contact us End -->
+<!-- Floating Logos Start -->
+    <section class="float-logos d-flex flex-column pe-1">
+        <a href="#" class="float-icon"><i class="fa-brands fa-facebook text-primary fa-2x mb-2"></i></a>
+        <a href="#" class="float-icon"><i class="fa-brands fa-instagram text-danger fa-2x mb-2"></i></a>
+        <a href="#" class="float-icon"><i class="fa-brands fa-whatsapp text-success fa-2x mb-2"></i></a>
+        <a href="#" class="float-icon"><i class="fa-brands fa-twitter text-info fa-2x mb-2"></i></a>
+        <a href="#" class="float-icon"><i class="fa-brands fa-youtube text-danger fa-2x mb-2"></i></a>
+    </section>
+<!-- Floating Logos End -->
+    <!------------------- Scripts ------------------->
+    <script src="fontawesome/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+</html>
